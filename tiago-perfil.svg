@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="268" viewBox="0 0 1080 268" role="img" aria-labelledby="title">
+<title id="title">Tiago Riêgo — Desenvolvimento full stack · Riegos Dev</title>
+<defs>
+  <pattern id="dot" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#ffffff" opacity=".22"/></pattern>
+  <linearGradient id="fire" x2=".8" y2="1"><stop stop-color="#ffb375"/><stop offset="1" stop-color="#ff592c"/></linearGradient>
+  <clipPath id="box"><rect width="1080" height="268" rx="24"/></clipPath>
+</defs>
+<g clip-path="url(#box)">
+  <rect width="1080" height="268" fill="#18191e"/>
+  <rect x="650" width="430" height="268" fill="url(#dot)"/>
+  <g fill="none" stroke="#ff7649" stroke-width="2">
+    <path d="M641 144H703Q722 144 722 125V90Q722 71 741 71H866M853 196H964Q983 196 983 177V141Q983 122 1002 122H1090"/>
+    <circle cx="633" cy="144" r="7"/><circle cx="722" cy="216" r="7"/>
+    <path d="M722 209V184Q722 165 741 165H833M899 103H942Q961 103 961 84V-8" opacity=".55"/>
+  </g>
+  <g transform="translate(853 134) rotate(-17)">
+    <circle r="91" fill="#18191e" stroke="#ff7946" stroke-opacity=".32"/>
+    <circle r="64" fill="none" stroke="url(#fire)" stroke-width="42" stroke-dasharray="298 105"/>
+    <circle cx="49" cy="-48" r="19" fill="#ff9b5c"/>
+    <path d="M-19 14 0 -5 19 14" stroke="#fff0df" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="rotate(62)"/>
+  </g>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <circle cx="60" cy="53" r="7" fill="#ff7040"/>
+    <text x="82" y="61" fill="#ff9768" font-size="22" font-weight="bold" letter-spacing="4">RIEGOS DEV</text>
+    <text x="50" y="157" fill="#fff9f2" font-size="88" font-weight="bold" letter-spacing="-4">Tiago Riêgo</text>
+    <text x="55" y="217" fill="#e6e2df" font-size="32">Desenvolvedor full stack</text>
+  </g>
+</g>
+</svg>
